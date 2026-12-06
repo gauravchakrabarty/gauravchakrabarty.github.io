@@ -31,7 +31,7 @@ My journey began amid the smoldering heart of India’s coal belt—the Jharia C
 
 ***
 
-## Certifications & Professional Training
+## Selected Professional Credentials
 
 <div class="certificate-slider">
 
