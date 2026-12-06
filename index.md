@@ -83,21 +83,25 @@ My journey began amid the smoldering heart of India’s coal belt—the Jharia C
 </div>
 
 <style>
+
 .certificate-slider {
   display: flex;
   align-items: center;
-  gap: 12px;
-  overflow: hidden;
-  margin: 25px 0;
+  gap: 15px;
+  width: 100%;
+  max-width: 1100px;
+  margin: 30px auto;
 }
 
 .certificate-track {
   display: flex;
-  gap: 18px;
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  gap: 20px;
   overflow-x: auto;
   scroll-behavior: smooth;
   scrollbar-width: none;
-  flex: 1;
 }
 
 .certificate-track::-webkit-scrollbar {
@@ -105,43 +109,33 @@ My journey began amid the smoldering heart of India’s coal belt—the Jharia C
 }
 
 .certificate-card {
-  flex: 0 0 calc(50% - 9px);
+  flex: 0 0 calc(50% - 10px);
   min-width: 0;
   padding: 15px;
-  background: #f5f7fa;
-  border-radius: 10px;
-  text-align: center;
   box-sizing: border-box;
+  background: #f5f7fa;
+  border-radius: 12px;
+  text-align: center;
 }
 
 .certificate-card img {
-  width: 100%;
-  height: 240px;
-  object-fit: contain;
+  display: block;
+  width: 100% !important;
+  height: 350px !important;
+  max-width: 100%;
+  object-fit: contain !important;
   background: white;
   border-radius: 8px;
-  display: block;
 }
 
 .certificate-card h3 {
-  font-size: 18px;
-  font-weight: 600;
-  margin: 12px 0 5px;
+  font-size: 19px;
+  margin-top: 15px;
   color: #17365d;
 }
 
 .certificate-card p {
   font-size: 15px;
-  color: #555;
-}
-
-.cert-btn {
-  border: none;
-  background: #17365d;
-  color: white;
-  padding: 10px 14px;
-  cursor: pointer;
-  border-radius: 50%;
 }
 
 @media(max-width:650px) {
@@ -150,9 +144,10 @@ My journey began amid the smoldering heart of India’s coal belt—the Jharia C
   }
 
   .certificate-card img {
-    height: 220px;
+    height: 280px !important;
   }
 }
+
 </style>
 
 <script>
