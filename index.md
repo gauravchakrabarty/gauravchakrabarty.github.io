@@ -30,6 +30,134 @@ My journey began amid the smoldering heart of India’s coal belt—the Jharia C
 <br>
 
 ***
+
+## Certifications & Professional Training
+
+<div class="certificate-slider">
+
+  <button class="cert-btn" onclick="moveCertificates(-1)">
+    &#10094;
+  </button>
+
+  <div class="certificate-track" id="certificateTrack">
+
+    <div class="certificate-card">
+      <img src="certificates/nasa-arset.jpg"
+           alt="NASA ARSET Certificate">
+      <h3>NASA ARSET</h3>
+      <p>Harnessing NISAR Training</p>
+    </div>
+
+    <div class="certificate-card">
+      <img src="certificates/esiil-training.jpg"
+           alt="ESIIL Certificate">
+      <h3>ESIIL</h3>
+      <p>Data Science Short Course</p>
+    </div>
+
+    <div class="certificate-card">
+      <img src="certificates/python-certificate.jpg"
+           alt="Python Certificate">
+      <h3>Python Programming</h3>
+      <p>Programming Certification</p>
+    </div>
+
+    <div class="certificate-card">
+      <img src="certificates/gis-training.jpg"
+           alt="GIS Certificate">
+      <h3>GIS Training</h3>
+      <p>Geospatial Technologies</p>
+    </div>
+
+  </div>
+
+  <button class="cert-btn" onclick="moveCertificates(1)">
+    &#10095;
+  </button>
+
+</div>
+
+<style>
+.certificate-slider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  overflow: hidden;
+  margin: 25px 0;
+}
+
+.certificate-track {
+  display: flex;
+  gap: 18px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  flex: 1;
+}
+
+.certificate-track::-webkit-scrollbar {
+  display: none;
+}
+
+.certificate-card {
+  flex: 0 0 calc(33.333% - 12px);
+  min-width: 0;
+  padding: 12px;
+  background: #f5f7fa;
+  border-radius: 10px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.certificate-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  background: white;
+}
+
+.certificate-card h3 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.certificate-card p {
+  font-size: 13px;
+}
+
+.cert-btn {
+  border: none;
+  background: #17365d;
+  color: white;
+  padding: 10px 14px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+@media(max-width:650px) {
+  .certificate-card {
+    flex: 0 0 85%;
+  }
+}
+</style>
+
+<script>
+function moveCertificates(direction) {
+  const track = document.getElementById(
+    "certificateTrack"
+  );
+
+  const card = track.querySelector(
+    ".certificate-card"
+  );
+
+  track.scrollBy({
+    left: direction * (card.offsetWidth + 18),
+    behavior: "smooth"
+  });
+}
+</script>
+
 ### Alma Mater
 ####  __M.Sc. in Geoinformatics__
 <img src="/img/BIT_Logo.png" width="50" height="50"> 
