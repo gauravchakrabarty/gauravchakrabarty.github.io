@@ -401,9 +401,12 @@ This project is a desktop application developed using __Visual Basic 6__ for the
 <details>
 <summary>🌍 GIS & Remote Sensing</summary>
 
-<a class="cert-item" href="certificates/certificate1.jpg" target="_blank">
-  <img src="YOUR_CERTIFYING_BODY_LOGO_URL" alt="Certifying body logo">
-  <span><strong>Certifying Body</strong><br>Certificate Name</span>
+<a class="cert-item" href="certificates/nisar-certificate.jpg" target="_blank">
+  <img src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" alt="NASA logo">
+  <span>
+    <strong>NASA ARSET</strong><br>
+    Harnessing NISAR: Next-Generation Radar Observations for Earth Applications
+  </span>
 </a>
 
 </details>
