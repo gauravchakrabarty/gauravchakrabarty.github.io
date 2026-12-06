@@ -406,6 +406,9 @@ This project is a desktop application developed using __Visual Basic 6__ for the
   <span>
     <strong>NASA ARSET</strong><br>
     Harnessing NISAR: Next-Generation Radar Observations for Earth Applications
+    <br>
+    <small class="cert-date">📅 November 2026</small>
+  </span>
   </span>
 </a>
 
