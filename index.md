@@ -109,7 +109,7 @@ My journey began amid the smoldering heart of India’s coal belt—the Jharia C
 }
 
 .certificate-card {
-  flex: 0 0 calc(50% - 10px);
+  flex: 0 0 100%;
   min-width: 0;
   padding: 15px;
   box-sizing: border-box;
