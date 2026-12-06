@@ -690,4 +690,18 @@ This project is a desktop application developed using __Visual Basic 6__ for the
 ![](https://komarev.com/ghpvc/?username=gauravchakrabarty&abbreviated=true&label=PROFILE+VIEWS)
 
 
+<footer style="text-align:center; padding:20px; border-top:1px solid #ddd;">
+
+  <p><strong>© 2026 Gaurav Chakrabarty</strong></p>
+
+  <p>
+    All rights reserved.
+    The original portfolio design, written content,
+    project descriptions and other original materials
+    may not be reproduced or redistributed without
+    prior written permission.
+  </p>
+
+</footer>
+
 
