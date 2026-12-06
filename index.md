@@ -42,24 +42,29 @@ My journey began amid the smoldering heart of India’s coal belt—the Jharia C
   <div class="certificate-track" id="certificateTrack">
 
     <div class="certificate-card">
-      <img src="certificates/nasa-arset.jpg"
-           alt="NASA ARSET Certificate">
+      <img src="Certificates/Data_Science.pngg"
+           alt="Applied Data Science Certificate">
+      <h3>WorldQuant University Applied Data Science Lab</h3>
+      <p>Applied Data Science</p>
+    </div>
+
+    <div class="certificate-card">
+      <img src="Certificates/NISAR.png"
+           alt="NASA-ARSET">
       <h3>NASA ARSET</h3>
-      <p>Harnessing NISAR Training</p>
+      <p>NISAR</p>
     </div>
-
     <div class="certificate-card">
-      <img src="certificates/esiil-training.jpg"
-           alt="ESIIL Certificate">
-      <h3>ESIIL</h3>
-      <p>Data Science Short Course</p>
+      <img src="Certificates/Nasa_open_science.jfif"
+           alt="NASA-ARSET">
+      <h3>NASA Open Science</h3>
+      <p>Open Science</p>
     </div>
-
     <div class="certificate-card">
-      <img src="certificates/python-certificate.jpg"
+      <img src="Certificates/PR-B1-016.jpg"
            alt="Python Certificate">
       <h3>Python Programming</h3>
-      <p>Programming Certification</p>
+      <p>Programming Certification St. Xaviers Kolkata</p>
     </div>
 
     <div class="certificate-card">
