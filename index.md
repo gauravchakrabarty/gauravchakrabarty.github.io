@@ -42,14 +42,14 @@ My journey began amid the smoldering heart of India’s coal belt—the Jharia C
   <div class="certificate-track" id="certificateTrack">
 
     <div class="certificate-card">
-      <img src="Certificates/Data_Science.png"
+      <img src="Certificates/Data_Science.PNG"
            alt="Applied Data Science Certificate">
       <h3>WorldQuant University Applied Data Science Lab</h3>
       <p>Applied Data Science</p>
     </div>
 
     <div class="certificate-card">
-      <img src="Certificates/NISAR.png"
+      <img src="Certificates/NISAR.PNG"
            alt="NASA-ARSET">
       <h3>NASA ARSET</h3>
       <p>NISAR</p>
