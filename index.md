@@ -42,7 +42,7 @@ My journey began amid the smoldering heart of India’s coal belt—the Jharia C
   <div class="certificate-track" id="certificateTrack">
 
     <div class="certificate-card">
-      <img src="Certificates/Data_Science.pngg"
+      <img src="Certificates/Data_Science.png"
            alt="Applied Data Science Certificate">
       <h3>WorldQuant University Applied Data Science Lab</h3>
       <p>Applied Data Science</p>
