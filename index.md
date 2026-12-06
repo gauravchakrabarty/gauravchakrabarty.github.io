@@ -355,6 +355,101 @@ This project is a desktop application developed using __Visual Basic 6__ for the
 ***
 ### _Certifications_
 ***
+
+## Certifications & Professional Training
+
+<style>
+.cert-list {
+  margin: 12px 0 20px;
+}
+.cert-list details {
+  border: 1px solid #ddd;
+  border-radius: 9px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+.cert-list summary {
+  padding: 15px;
+  cursor: pointer;
+  font-weight: 600;
+  background: #f5f7fa;
+}
+.cert-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 13px 16px;
+  border-top: 1px solid #eee;
+  text-decoration: none !important;
+  color: inherit !important;
+}
+.cert-item:hover {
+  background: #f5f7fa;
+}
+.cert-item img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+.cert-item span {
+  line-height: 1.5;
+}
+</style>
+
+<div class="cert-list">
+
+<details>
+<summary>🌍 GIS & Remote Sensing</summary>
+
+<a class="cert-item" href="certificates/certificate1.jpg" target="_blank">
+  <img src="YOUR_CERTIFYING_BODY_LOGO_URL" alt="Certifying body logo">
+  <span><strong>Certifying Body</strong><br>Certificate Name</span>
+</a>
+
+</details>
+
+<details>
+<summary>🛰️ Earth Observation & Space Technology</summary>
+
+<a class="cert-item" href="certificates/nisar-certificate.jpg" target="_blank">
+  <img src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" alt="NASA logo">
+  <span><strong>NASA ARSET</strong><br>Harnessing NISAR: Next-Generation Radar Observations for Earth Applications</span>
+</a>
+
+</details>
+
+<details>
+<summary>💻 Programming & Information Technology</summary>
+
+<a class="cert-item" href="certificates/certificate2.jpg" target="_blank">
+  <img src="YOUR_CERTIFYING_BODY_LOGO_URL" alt="Certifying body logo">
+  <span><strong>Certifying Body</strong><br>Certificate Name</span>
+</a>
+
+</details>
+
+<details>
+<summary>📊 Data Science & Artificial Intelligence</summary>
+
+<a class="cert-item" href="certificates/applied-data-science-lab.jpg" target="_blank">
+  <img src="YOUR_CERTIFYING_BODY_LOGO_URL" alt="Certifying body logo">
+  <span><strong>Certifying Organisation</strong><br>Applied Data Science Lab – Eight Projects Completed</span>
+</a>
+
+</details>
+
+<details>
+<summary>📚 Research & Professional Development</summary>
+
+<a class="cert-item" href="certificates/esiil-certificate.jpg" target="_blank">
+  <img src="YOUR_ESIIL_LOGO_URL" alt="ESIIL logo">
+  <span><strong>ESIIL</strong><br>ESIIL Data Short Course</span>
+</a>
+
+</details>
+
+</div>
+
 <img src="/img/st-xv-logo.jpg" width="25" height="20"> Certificate in __Python & R Programming and Application to Data Analytics__ from __St. Xavier College__, Kolkata, India, in March 2024.
 
 <img src="/img/JU_Logo.png" width="25" height="20">  __Programming ArcGIS with Python__ from __Jadavpur University__, Kolkata in Oct 2021.
