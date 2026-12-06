@@ -419,6 +419,42 @@ This project is a desktop application developed using __Visual Basic 6__ for the
     <small class="cert-date">📅 September 2026</small>
   </span>  
 </a>
+<a class="cert-item" href="certificates/Species_Distribution_GEE.jpg" target="_blank">
+  <img src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" alt="NASA logo">
+  <span>
+    <strong>NASA ARSET</strong><br>
+    Species Distribution Modeling with Google Earth Engine
+    <br>
+    <small class="cert-date">📅 August 2026</small>
+  </span>  
+</a>
+<a class="cert-item" href="certificates/Floods.jpg" target="_blank">
+  <img src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" alt="NASA logo">
+  <span>
+    <strong>NASA ARSET</strong><br>
+    Monitoring and Predicting Floods Using Earth Observations for Planning and Preparedness
+    <br>
+    <small class="cert-date">📅 August 2026</small>
+  </span>  
+</a>
+<a class="cert-item" href="certificates/Thermal_RS.jpg" target="_blank">
+  <img src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" alt="NASA logo">
+  <span>
+    <strong>NASA ARSET</strong><br>
+    Introduction to Thermal Remote Sensing and Applications in Urban Heat Island Mapping
+    <br>
+    <small class="cert-date">📅 July 2026</small>
+  </span>  
+</a>
+<a class="cert-item" href="certificates/Biomass.jpg" target="_blank">
+  <img src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" alt="NASA logo">
+  <span>
+    <strong>NASA ARSET</strong><br>
+    Estimating Biomass and Change with GEDI and the OBIWAN API
+    <br>
+    <small class="cert-date">📅 July 2026</small>
+  </span>  
+</a>
 </details>
 
 <details>
