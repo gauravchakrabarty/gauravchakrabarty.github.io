@@ -105,9 +105,9 @@ My journey began amid the smoldering heart of India’s coal belt—the Jharia C
 }
 
 .certificate-card {
-  flex: 0 0 calc(33.333% - 12px);
+  flex: 0 0 calc(50% - 9px);
   min-width: 0;
-  padding: 12px;
+  padding: 15px;
   background: #f5f7fa;
   border-radius: 10px;
   text-align: center;
@@ -116,18 +116,23 @@ My journey began amid the smoldering heart of India’s coal belt—the Jharia C
 
 .certificate-card img {
   width: 100%;
-  height: 180px;
+  height: 240px;
   object-fit: contain;
   background: white;
+  border-radius: 8px;
+  display: block;
 }
 
 .certificate-card h3 {
-  font-size: 16px;
-  margin-bottom: 5px;
+  font-size: 18px;
+  font-weight: 600;
+  margin: 12px 0 5px;
+  color: #17365d;
 }
 
 .certificate-card p {
-  font-size: 13px;
+  font-size: 15px;
+  color: #555;
 }
 
 .cert-btn {
@@ -141,7 +146,11 @@ My journey began amid the smoldering heart of India’s coal belt—the Jharia C
 
 @media(max-width:650px) {
   .certificate-card {
-    flex: 0 0 85%;
+    flex: 0 0 90%;
+  }
+
+  .certificate-card img {
+    height: 220px;
   }
 }
 </style>
