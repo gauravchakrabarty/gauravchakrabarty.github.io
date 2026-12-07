@@ -473,13 +473,175 @@ This project is a desktop application developed using __Visual Basic 6__ for the
     <small class="cert-date">📅 March 2026</small>
   </span>  
 </a>
-<a class="cert-item" href="certificates/Geostationary.jpg" target="_blank">
+<a class="cert-item" href="certificates/Solar_Induced.jpg" target="_blank">
   <img src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" alt="NASA logo">
   <span>
     <strong>NASA ARSET</strong><br>
     Solar Induced Fluorescence (SIF) Observations for Assessing Vegetation Changes Related to Floods, Drought, and Fire Impacts Training Plan
     <br>
     <small class="cert-date">📅 March 2026</small>
+  </span>  
+</a>
+<a class="cert-item" href="certificates/GEDI.jpg" target="_blank">
+  <img src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" alt="NASA logo">
+  <span>
+    <strong>NASA ARSET</strong><br>
+    Spaceborne LiDAR for Monitoring Vegetation Structure and Biomass using GEDI
+    <br>
+    <small class="cert-date">📅 January 2026</small>
+  </span>  
+</a>
+<a class="cert-item" href="certificates/Invasive_species.jpg" target="_blank">
+  <img src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" alt="NASA logo">
+  <span>
+    <strong>NASA ARSET</strong><br>
+    Airborne Data Applications for Invasive Species Mapping
+    <br>
+    <small class="cert-date">📅 January 2026</small>
+  </span>  
+</a>
+<a class="cert-item" href="certificates/GDDP-CMIP6.jpg" target="_blank">
+  <img src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" alt="NASA logo">
+  <span>
+    <strong>NASA ARSET</strong><br>
+    Assessing Extreme Weather Statistics using NASA Earth eXchange Global Daily Downscaled Projections (NEX-GDDP-CMIP6)
+    <br>
+    <small class="cert-date">📅 January 2026</small>
+  </span>  
+</a>
+<a class="cert-item" href="certificates/Infectious_Diseases.jpg" target="_blank">
+  <img src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" alt="NASA logo">
+  <span>
+    <strong>NASA ARSET</strong><br>
+    Remote Sensing for Climate-Sensitive Infectious Diseases
+    <br>
+    <small class="cert-date">📅 Decembar 2025</small>
+  </span>  
+</a>
+<a class="cert-item" href="certificates/Snow_Ice.jpg" target="_blank">
+  <img src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" alt="NASA logo">
+  <span>
+    <strong>NASA ARSET</strong><br>
+    Introduction to NASA Snow and Ice Data Products and Applications for Water Resources Management
+    <br>
+    <small class="cert-date">📅 October 2025</small>
+  </span>  
+</a>
+<a class="cert-item" href="certificates/Sea_level_change.jpg" target="_blank">
+  <img src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" alt="NASA logo">
+  <span>
+    <strong>NASA ARSET</strong><br>
+    Sea Level Change Tools for Planning and Decision Support
+    <br>
+    <small class="cert-date">📅 October 2025</small>
+  </span>  
+</a>
+<a class="cert-item" href="certificates/LiDAR_Profiling.jpg" target="_blank">
+  <img src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" alt="NASA logo">
+  <span>
+    <strong>NASA ARSET</strong><br>
+    LiDAR Profiling Satellite Observations for Air Quality Applications
+    <br>
+    <small class="cert-date">📅 Septembar 2025</small>
+  </span>  
+</a>
+<a class="cert-item" href="certificates/Surface_Water_Height.jpg" target="_blank">
+  <img src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" alt="NASA logo">
+  <span>
+    <strong>NASA ARSET</strong><br>
+    Monitoring Global Terrestrial Surface Water Height using Remote Sensing
+    <br>
+    <small class="cert-date">📅 July 2025</small>
+  </span>  
+</a>
+<a class="cert-item" href="certificates/Wildfire_monitoring.jpg" target="_blank">
+  <img src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" alt="NASA logo">
+  <span>
+    <strong>NASA ARSET</strong><br>
+    Introduction to NASA Earth Observations and Tools for Operational Wildfire Monitoring and Management
+    <br>
+    <small class="cert-date">📅 July 2025</small>
+  </span>  
+</a>
+<a class="cert-item" href="certificates/Wildfire_monitoring.jpg" target="_blank">
+  <img src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" alt="NASA logo">
+  <span>
+    <strong>NASA ARSET</strong><br>
+    The Application of Earth Observations for Assessing Waterborne Disease Risk
+    <br>
+    <small class="cert-date">📅 May 2025</small>
+  </span>  
+</a>
+<a class="cert-item" href="certificates/Wildfire_monitoring.jpg" target="_blank">
+  <img src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" alt="NASA logo">
+  <span>
+    <strong>NASA ARSET</strong><br>
+    The Application of Earth Observations for Assessing Waterborne Disease Risk
+    <br>
+    <small class="cert-date">📅 May 2025</small>
+  </span>  
+</a>
+<a class="cert-item" href="certificates/Landslide_monitoring.jpg" target="_blank">
+  <img src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" alt="NASA logo">
+  <span>
+    <strong>NASA ARSET</strong><br>
+    Landslide Monitoring and Risk Assessment Using NASA Earth System Data
+    <br>
+    <small class="cert-date">📅 May 2025</small>
+  </span>  
+</a>
+<a class="cert-item" href="certificates/Spectral_Indices.jpg" target="_blank">
+  <img src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" alt="NASA logo">
+  <span>
+    <strong>NASA ARSET</strong><br>
+    Calculating Spectral Indices for Land and Aquatic Applications Using QGIS
+    <br>
+    <small class="cert-date">📅 April 2025</small>
+  </span>  
+</a>
+<a class="cert-item" href="certificates/Blue_Carbon.jpg" target="_blank">
+  <img src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" alt="NASA logo">
+  <span>
+    <strong>NASA ARSET</strong><br>
+    Earth Observations of Blue Carbon Ecosystems
+    <br>
+    <small class="cert-date">📅 April 2025</small>
+  </span>  
+</a>
+<a class="cert-item" href="certificates/SAR.jpg" target="_blank">
+  <img src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" alt="NASA logo">
+  <span>
+    <strong>NASA ARSET</strong><br>
+    An Introduction to Synthetic Aperture Radar (SAR) and Its Applications
+    <br>
+    <small class="cert-date">📅 January 2025</small>
+  </span>  
+</a>
+<a class="cert-item" href="certificates/Methane_obs.jpg" target="_blank">
+  <img src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" alt="NASA logo">
+  <span>
+    <strong>NASA ARSET</strong><br>
+    Methane Observations for Large Emission Event Detection and Monitoring
+    <br>
+    <small class="cert-date">📅 January 2025</small>
+  </span>  
+</a>
+<a class="cert-item" href="certificates/Water_Quality_Monitoring.jpg" target="_blank">
+  <img src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" alt="NASA logo">
+  <span>
+    <strong>NASA ARSET</strong><br>
+    Introduction to Plankton, Aerosol, Cloud, Ocean Ecosystem (PACE) Hyperspectral Observations for Water Quality Monitoring
+    <br>
+    <small class="cert-date">📅 January 2025</small>
+  </span>  
+</a>
+<a class="cert-item" href="certificates/Invasive_Species_Monitoring.jpg" target="_blank">
+  <img src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" alt="NASA logo">
+  <span>
+    <strong>NASA ARSET</strong><br>
+    Invasive Species Monitoring with Remote Sensing
+    <br>
+    <small class="cert-date">📅 October 2024</small>
   </span>  
 </a>
 </details>
