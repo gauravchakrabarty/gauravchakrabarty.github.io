@@ -14,7 +14,7 @@ My journey began amid the smoldering heart of India’s coal belt—the Jharia C
 
 * Knowledge of Data Analysis using Python and SQL
   
-* Knowledge of programming languages like C, C++, C#.NET, VB.NET, and RDBMS software like MS Access, Oracle, PostgreSQL, and MS-SQL Server.
+* Knowledge of programming languages like C, C++, VB.NET, and RDBMS software like MS Access, Oracle, PostgreSQL, and MS-SQL Server.
   
 * Knowledge of GIS and Image processing software like ArcGIS, QGIS, and ERDAS Imagine.
   
@@ -453,6 +453,33 @@ This project is a desktop application developed using __Visual Basic 6__ for the
     Estimating Biomass and Change with GEDI and the OBIWAN API
     <br>
     <small class="cert-date">📅 July 2026</small>
+  </span>  
+</a>
+<a class="cert-item" href="certificates/LULC.jpg" target="_blank">
+  <img src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" alt="NASA logo">
+  <span>
+    <strong>NASA ARSET</strong><br>
+    Visualizing Land Cover and Land Use Change with NASA Satellite Imagery
+    <br>
+    <small class="cert-date">📅 April 2026</small>
+  </span>  
+</a>
+<a class="cert-item" href="certificates/Geostationary.jpg" target="_blank">
+  <img src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" alt="NASA logo">
+  <span>
+    <strong>NASA ARSET</strong><br>
+    Geostationary Remote Sensing of Trace Gases for Air Quality Applications in North America
+    <br>
+    <small class="cert-date">📅 March 2026</small>
+  </span>  
+</a>
+<a class="cert-item" href="certificates/Geostationary.jpg" target="_blank">
+  <img src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" alt="NASA logo">
+  <span>
+    <strong>NASA ARSET</strong><br>
+    Solar Induced Fluorescence (SIF) Observations for Assessing Vegetation Changes Related to Floods, Drought, and Fire Impacts Training Plan
+    <br>
+    <small class="cert-date">📅 March 2026</small>
   </span>  
 </a>
 </details>
